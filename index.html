@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi | Estetis & Responsif</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="brand">
+                <div class="logo">Qimmaw Porto<span>folio</span></div>
+                <div class="brand-tagline">Rifky Maulana S.SI</div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">🌙</button>
+            </div>
+
+            <nav class="navigation" id="mainNav">
+                <a href="#home">Home</a>
+                <a href="#bio">Tentang Saya</a>
+                <a href="#skills">Keahlian</a>
+                <a href="#projects">Projek</a>
+                <a href="#sertifikat">Sertifikat</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <span class="eyebrow">Salam kreatif</span>
+                    <h1>Halo, saya <span>Qimmaw</span> Developer</h1>
+                    <p>Saya merancang pengalaman web responsif yang estetis, cepat, dan mudah digunakan di semua perangkat.</p>
+                    <div class="hero-actions">
+                        <a href="#bio" class="btn">Lihat Biografi</a>
+                        <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                    </div>
+                    <div class="hero-status">
+                        <p>Saya fokus pada <span class="typing" id="typingText">UI/UX Design</span>.</p>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal delay-1">
+                    <div class="hero-card">
+                        <div class="hero-card__circle"></div>
+                        <div class="hero-cover-wrapper">
+                            <img class="hero-cover" src="cover.jpg.jpeg" alt="Foto Cover Portofolio">
+                            <div class="hero-cover-glow"></div>
+                        </div>
+                        <div class="hero-card__content">
+                            <h3>Portofolio Rifky Maulana</h3>
+                            <p>Responsive layout, animasi halus, dan navigasi intuitif untuk setiap layar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container hero-game reveal delay-2">
+                <div class="dino-game" id="dinoGame">
+                    <div class="game-header">
+                        <div>
+                            <h3>Mini Game Buatan Qimmaw</h3>
+                            <p>Tekan spasi atau klik untuk lompat dan hindari rintangan.</p>
+                        </div>
+                        <span class="game-score" id="dinoScore">Skor: 0</span>
+                    </div>
+                    <div class="game-area" id="gameArea">
+                        <div class="dino" id="dino"></div>
+                        <div class="obstacle" id="obstacle"></div>
+                        <div class="ground"></div>
+                        <div class="game-message" id="gameMessage">Klik atau tekan spasi untuk memulai.</div>
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="dinoStartBtn">Mulai Game</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="bio" class="bio section">
+            <div class="container section-head reveal">
+                <h2>Biografi <span>Saya</span></h2>
+                <p>Dengan kombinasi desain dan pengembangan, saya membuat produk digital yang memiliki nilai estetika dan kinerja.</p>
+            </div>
+
+            <div class="container bio-grid">
+                <div class="bio-card reveal delay-1">
+                    <img class="avatar-photo" src="profile.jpg.jpeg" alt="Foto Profil">
+                </div>
+                <div class="bio-text reveal delay-2">
+                    <h3>Siapa sih Rifky Maulana?</h3>
+                    <p>Saya Seorang Full-Stack Developer dengan pengalaman 1 tahun dalam membangun aplikasi web yang dinamis dan user friendly. Mampu menggunakan HTML, JavaScript, CSS, React.js dan Node.js dan teknologi lainnya.</p>
+                    <p>Saya percaya bahwa pengalaman pengguna terbaik hadir dari detail yang dipikirkan dengan matang dan implementasi yang solid.</p>
+                    <ul class="bio-list">
+                        <li>✅ Desain UI/UX adaptif</li>
+                        <li>✅ Website cepat dan responsif</li>
+                        <li>✅ Animasi halus dan interaksi canggih</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section">
+            <div class="container section-head reveal">
+                <h2>Keahlian <span>Qimmaw</span></h2>
+                <p>Teknologi dan kemampuan yang saya gunakan untuk membangun situs web berkualitas tinggi.</p>
+            </div>
+
+            <div class="container skills-grid">
+                <div class="skill-card reveal delay-1">
+                    <div class="skill-card__icon" aria-hidden="true">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 7H20M4 12H14M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Menggunakan HTML, CSS, dan JavaScript untuk membuat antarmuka yang responsif dan menarik.</p>
+                </div>
+                <div class="skill-card reveal delay-2">
+                    <div class="skill-card__icon" aria-hidden="true">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 7L12 3L20 7L12 21L4 7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M12 3V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Menghasilkan desain visual yang efektif dengan fokus pada pengalaman pengguna yang nyaman.</p>
+                </div>
+                <div class="skill-card reveal delay-3">
+                    <div class="skill-card__icon" aria-hidden="true">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20C16.4183 20 20 16.4183 20 12C20 7.58169 16.4183 4 12 4C7.58172 4 4 7.58169 4 12C4 16.4183 7.58172 20 12 20Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 8V12L14.5 13.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Performance & Animasi</h3>
+                    <p>Mempercepat waktu muat dan menyajikan transisi halus yang meningkatkan pengalaman pengguna.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="container section-head reveal delay-1">
+                <h2>Projek <span>GitHub</span></h2>
+                <p>Menampilkan repositori web publik dari GitHub pengguna pilihan.</p>
+            </div>
+
+            <div class="container projects-grid" id="projectList">
+                <div class="project-card loading-card reveal delay-1">
+                    <div class="project-card__thumb shimmer"></div>
+                    <div class="project-card__body">
+                        <h3>Memuat project...</h3>
+                        <p>Memuat repositori dari GitHub. Ubah nama pengguna di script jika perlu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sertifikat" class="sertifikat section">
+            <div class="container section-head reveal">
+                <h2>Sertifikat & <span>Pengalaman</span></h2>
+                <p>Klik tombol di bawah untuk membuka tampilan sertifikat yang lebih besar.</p>
+            </div>
+
+            <div class="container grid-sertifikat">
+                <article class="card reveal delay-1">
+                    <h3>Web Development</h3>
+                    <p>Sertifikasi keahlian dalam membangun aplikasi web modern berskala industri.</p>
+                    <button type="button" class="btn-view" data-cert-key="web" data-cert-title="Sertifikat Web Development">Lihat Sertifikat</button>
+                </article>
+
+                <article class="card reveal delay-2">
+                    <h3>UI/UX Design</h3>
+                    <p>Penghargaan atas penyelesaian kelas desain antarmuka dan pengalaman pengguna.</p>
+                    <button type="button" class="btn-view" data-cert-key="uiux" data-cert-title="Sertifikat UI/UX Design">Lihat Sertifikat</button>
+                </article>
+
+                <article class="card reveal delay-3">
+                    <h3>JavaScript Advanced</h3>
+                    <p>Sertifikat kompetensi pemrograman JavaScript dan logika kompleks.</p>
+                    <button type="button" class="btn-view" data-cert-key="js" data-cert-title="Sertifikat JavaScript Advanced">Lihat Sertifikat</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container section-head reveal">
+                <h2>Kontak <span>Saya</span></h2>
+                <p>Siap membantu Anda mengubah ide menjadi solusi digital yang menarik.</p>
+            </div>
+
+            <div class="container contact-grid reveal delay-1">
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p>Maulanarifky647@gmail.com</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Telepon</h3>
+                    <p>+6281932089426</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Media Sosial</h3>
+                    <p>Instagram: @Qimmawww</p>
+                </div>
+            </div>
+
+            <div class="container contact-form-wrapper reveal delay-2">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="contactName">Nama Lengkap</label>
+                        <input type="text" id="contactName" name="contactName" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email</label>
+                        <input type="email" id="contactEmail" name="contactEmail" placeholder="email@contoh.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Pesan</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Tuliskan pesan atau permintaan Anda..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="modalSertifikat" class="modal">
+        <div class="modal-window">
+            <button type="button" class="close-btn" aria-label="Tutup popup">&times;</button>
+            <div class="modal-content">
+                <h3 id="modalTitle">Judul Sertifikat</h3>
+                <img id="modalImg" src="" alt="Sertifikat">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Portofolio Qimmawww. Dibuat dengan <span>♥</span></p>
+            <p>Desain responsif dan interaktif.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+    <a href="https://wa.me/6281932089426" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp">
+        <span>Chat WA</span>
+    </a>
+    <script src="script.js"></script>
+</body>
+</html>
